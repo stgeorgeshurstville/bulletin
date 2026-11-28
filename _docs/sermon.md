@@ -20,81 +20,43 @@ order: 2
 ### Prayer
 Dear God, thank you for letting us know you. Please help us learn from your word. Help us to serve and praise you. **Amen!**
 
-### Acts 6:8-7:60 (NIV)
+### Acts 9:1-31 (NIV)
 
-**Stephen Seized**
+Meanwhile, Saul was still breathing out murderous threats against the Lord’s disciples. He went to the high priest ² and asked him for letters to the synagogues in Damascus, so that if he found any there who belonged to the Way, whether men or women, he might take them as prisoners to Jerusalem. ³ As he neared Damascus on his journey, suddenly a light from heaven flashed around him. ⁴ He fell to the ground and heard a voice say to him, “Saul, Saul, why do you persecute me?”
 
-⁸ Now Stephen, a man full of God’s grace and power, performed great wonders and signs among the people. ⁹ Opposition arose, however, from members of the Synagogue of the Freedmen (as it was called)—Jews of Cyrene and Alexandria as well as the provinces of Cilicia and Asia—who began to argue with Stephen. ¹⁰ But they could not stand up against the wisdom the Spirit gave him as he spoke.
+⁵ “Who are you, Lord?” Saul asked.
 
-¹¹ Then they secretly persuaded some men to say, “We have heard Stephen speak blasphemous words against Moses and against God.”
+“I am Jesus, whom you are persecuting,” he replied. ⁶ “Now get up and go into the city, and you will be told what you must do.”
 
-¹² So they stirred up the people and the elders and the teachers of the law. They seized Stephen and brought him before the Sanhedrin. ¹³ They produced false witnesses, who testified, “This fellow never stops speaking against this holy place and against the law. ¹⁴ For we have heard him say that this Jesus of Nazareth will destroy this place and change the customs Moses handed down to us.”
+⁷ The men traveling with Saul stood there speechless; they heard the sound but did not see anyone. ⁸ Saul got up from the ground, but when he opened his eyes he could see nothing. So they led him by the hand into Damascus. ⁹ For three days he was blind, and did not eat or drink anything.
 
-¹⁵ All who were sitting in the Sanhedrin looked intently at Stephen, and they saw that his face was like the face of an angel.
+¹⁰ In Damascus there was a disciple named Ananias. The Lord called to him in a vision, “Ananias!”
 
-**Stephen’s Speech to the Sanhedrin**
+“Yes, Lord,” he answered.
 
-¹ Then the high priest asked Stephen, “Are these charges true?”
+¹¹ The Lord told him, “Go to the house of Judas on Straight Street and ask for a man from Tarsus named Saul, for he is praying. ¹² In a vision he has seen a man named Ananias come and place his hands on him to restore his sight.”
 
-² To this he replied: “Brothers and fathers, listen to me! The God of glory appeared to our father Abraham while he was still in Mesopotamia, before he lived in Harran. ³ ‘Leave your country and your people,’ God said, ‘and go to the land I will show you.’ 
+¹³ “Lord,” Ananias answered, “I have heard many reports about this man and all the harm he has done to your holy people in Jerusalem. ¹⁴ And he has come here with authority from the chief priests to arrest all who call on your name.”
 
-⁴ “So he left the land of the Chaldeans and settled in Harran. After the death of his father, God sent him to this land where you are now living. ⁵ He gave him no inheritance here, not even enough ground to set his foot on. But God promised him that he and his descendants after him would possess the land, even though at that time Abraham had no child. ⁶ God spoke to him in this way: ‘For four hundred years your descendants will be strangers in a country not their own, and they will be enslaved and mistreated. ⁷ But I will punish the nation they serve as slaves,’ God said, ‘and afterward they will come out of that country and worship me in this place.’ ⁸ Then he gave Abraham the covenant of circumcision. And Abraham became the father of Isaac and circumcised him eight days after his birth. Later Isaac became the father of Jacob, and Jacob became the father of the twelve patriarchs.
+¹⁵ But the Lord said to Ananias, “Go! This man is my chosen instrument to proclaim my name to the Gentiles and their kings and to the people of Israel. ¹⁶ I will show him how much he must suffer for my name.”
 
-⁹ “Because the patriarchs were jealous of Joseph, they sold him as a slave into Egypt. But God was with him ¹⁰ and rescued him from all his troubles. He gave Joseph wisdom and enabled him to gain the goodwill of Pharaoh king of Egypt. So Pharaoh made him ruler over Egypt and all his palace.
+¹⁷ Then Ananias went to the house and entered it. Placing his hands on Saul, he said, “Brother Saul, the Lord—Jesus, who appeared to you on the road as you were coming here—has sent me so that you may see again and be filled with the Holy Spirit.” ¹⁸ Immediately, something like scales fell from Saul’s eyes, and he could see again. He got up and was baptized, ¹⁹ and after taking some food, he regained his strength.
 
-¹¹ “Then a famine struck all Egypt and Canaan, bringing great suffering, and our ancestors could not find food. ¹² When Jacob heard that there was grain in Egypt, he sent our forefathers on their first visit. ¹³ On their second visit, Joseph told his brothers who he was, and Pharaoh learned about Joseph’s family. ¹⁴ After this, Joseph sent for his father Jacob and his whole family, seventy-five in all. ¹⁵ Then Jacob went down to Egypt, where he and our ancestors died. ¹⁶ Their bodies were brought back to Shechem and placed in the tomb that Abraham had bought from the sons of Hamor at Shechem for a certain sum of money.
+Saul spent several days with the disciples in Damascus. ²⁰ At once he began to preach in the synagogues that Jesus is the Son of God. ²¹ All those who heard him were astonished and asked, “Isn’t he the man who raised havoc in Jerusalem among those who call on this name? And hasn’t he come here to take them as prisoners to the chief priests?” ²² Yet Saul grew more and more powerful and baffled the Jews living in Damascus by proving that Jesus is the Messiah.
 
-¹⁷ “As the time drew near for God to fulfill his promise to Abraham, the number of our people in Egypt had greatly increased. ¹⁸ Then ‘a new king, to whom Joseph meant nothing, came to power in Egypt.’ ¹⁹ He dealt treacherously with our people and oppressed our ancestors by forcing them to throw out their newborn babies so that they would die.
+²³ After many days had gone by, there was a conspiracy among the Jews to kill him, ²⁴ but Saul learned of their plan. Day and night they kept close watch on the city gates in order to kill him. ²⁵ But his followers took him by night and lowered him in a basket through an opening in the wall.
 
-²⁰ “At that time Moses was born, and he was no ordinary child. For three months he was cared for by his family. ²¹ When he was placed outside, Pharaoh’s daughter took him and brought him up as her own son. ²² Moses was educated in all the wisdom of the Egyptians and was powerful in speech and action.
+²⁶ When he came to Jerusalem, he tried to join the disciples, but they were all afraid of him, not believing that he really was a disciple. ²⁷ But Barnabas took him and brought him to the apostles. He told them how Saul on his journey had seen the Lord and that the Lord had spoken to him, and how in Damascus he had preached fearlessly in the name of Jesus. ²⁸ So Saul stayed with them and moved about freely in Jerusalem, speaking boldly in the name of the Lord. ²⁹ He talked and debated with the Hellenistic Jews, but they tried to kill him. ³⁰ When the believers learned of this, they took him down to Caesarea and sent him off to Tarsus.
 
-²³ “When Moses was forty years old, he decided to visit his own people, the Israelites. ²⁴ He saw one of them being mistreated by an Egyptian, so he went to his defense and avenged him by killing the Egyptian. ²⁵ Moses thought that his own people would realize that God was using him to rescue them, but they did not. ²⁶ The next day Moses came upon two Israelites who were fighting. He tried to reconcile them by saying, ‘Men, you are brothers; why do you want to hurt each other?’
-
-²⁷ “But the man who was mistreating the other pushed Moses aside and said, ‘Who made you ruler and judge over us? ²⁸ Are you thinking of killing me as you killed the Egyptian yesterday?’ ²⁹ When Moses heard this, he fled to Midian, where he settled as a foreigner and had two sons.
-
-³⁰ “After forty years had passed, an angel appeared to Moses in the flames of a burning bush in the desert near Mount Sinai. ³¹ When he saw this, he was amazed at the sight. As he went over to get a closer look, he heard the Lord say: ³² ‘I am the God of your fathers, the God of Abraham, Isaac and Jacob.’ Moses trembled with fear and did not dare to look.
-
-³³ “Then the Lord said to him, ‘Take off your sandals, for the place where you are standing is holy ground. ³⁴ I have indeed seen the oppression of my people in Egypt. I have heard their groaning and have come down to set them free. Now come, I will send you back to Egypt.’ 
-
-³⁵ “This is the same Moses they had rejected with the words, ‘Who made you ruler and judge?’ He was sent to be their ruler and deliverer by God himself, through the angel who appeared to him in the bush. ³⁶ He led them out of Egypt and performed wonders and signs in Egypt, at the Red Sea and for forty years in the wilderness.
-
-³⁷ “This is the Moses who told the Israelites, ‘God will raise up for you a prophet like me from your own people.’ ³⁸ He was in the assembly in the wilderness, with the angel who spoke to him on Mount Sinai, and with our ancestors; and he received living words to pass on to us.
-
-³⁹ “But our ancestors refused to obey him. Instead, they rejected him and in their hearts turned back to Egypt. ⁴⁰ They told Aaron, ‘Make us gods who will go before us. As for this fellow Moses who led us out of Egypt—we don’t know what has happened to him!’ ⁴¹ That was the time they made an idol in the form of a calf. They brought sacrifices to it and reveled in what their own hands had made. ⁴² But God turned away from them and gave them over to the worship of the sun, moon and stars. This agrees with what is written in the book of the prophets:
-
-“‘Did you bring me sacrifices and offerings
-forty years in the wilderness, people of Israel?
-⁴³ You have taken up the tabernacle of Molek
-and the star of your god Rephan,
-the idols you made to worship.
-Therefore I will send you into exile’ beyond Babylon.
-⁴⁴ “Our ancestors had the tabernacle of the covenant law with them in the wilderness. It had been made as God directed Moses, according to the pattern he had seen. ⁴⁵ After receiving the tabernacle, our ancestors under Joshua brought it with them when they took the land from the nations God drove out before them. It remained in the land until the time of David, ⁴⁶ who enjoyed God’s favor and asked that he might provide a dwelling place for the God of Jacob. ⁴⁷ But it was Solomon who built a house for him.
-
-⁴⁸ “However, the Most High does not live in houses made by human hands. As the prophet says:
-
-⁴⁹ “‘Heaven is my throne,
-and the earth is my footstool.
-What kind of house will you build for me?
-says the Lord.
-Or where will my resting place be?
-⁵⁰ Has not my hand made all these things?’ 
-⁵¹ “You stiff-necked people! Your hearts and ears are still uncircumcised. You are just like your ancestors: You always resist the Holy Spirit! ⁵² Was there ever a prophet your ancestors did not persecute? They even killed those who predicted the coming of the Righteous One. And now you have betrayed and murdered him— ⁵³ you who have received the law that was given through angels but have not obeyed it.”
-
-**The Stoning of Stephen**
-
-⁵⁴ When the members of the Sanhedrin heard this, they were furious and gnashed their teeth at him. ⁵⁵ But Stephen, full of the Holy Spirit, looked up to heaven and saw the glory of God, and Jesus standing at the right hand of God. ⁵⁶ “Look,” he said, “I see heaven open and the Son of Man standing at the right hand of God.”
-
-⁵⁷ At this they covered their ears and, yelling at the top of their voices, they all rushed at him, ⁵⁸ dragged him out of the city and began to stone him. Meanwhile, the witnesses laid their coats at the feet of a young man named Saul.
-
-⁵⁹ While they were stoning him, Stephen prayed, “Lord Jesus, receive my spirit.” ⁶⁰ Then he fell on his knees and cried out, “Lord, do not hold this sin against them.” When he had said this, he fell asleep.
+³¹ Then the church throughout Judea, Galilee and Samaria enjoyed a time of peace and was strengthened. Living in the fear of the Lord and encouraged by the Holy Spirit, it increased in numbers.
 
 ## Sermon Outline
-### The Gospel Crosses Barriers
-- Why we get angry
-- Stephen is attacking what's holy
-- God's place
-- God's people
-- Idols and the Spirit of Christ
+### 
+- Who was Saul? (vv. 1–2)
+- What happened to him? (vv. 3–9)
+- What changed? — (vv. 10–20)
+- Who did he become? — (vv. 20–31)
+
 
 
 
