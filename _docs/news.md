@@ -37,7 +37,11 @@ Celebrate the joy of Christmas morning with us! Come and rejoice in the birth of
 
 ### Who to talk to about things at church
   <img width="236" alt="Who to talk to about things at church" src="https://github.com/stgeorgeshurstville/bulletin/blob/6b0f018002ead396f86f5c2770762f1ae25211d0/images/who%20to%20contact%20at%20church.png">
-  
+
+### New Life Nepali Church has moved
+
+New Life Nepali church has been renting our hall for use in the last couple of years - on Sundays at 530pm. We wanted to support a group of brothers and sisters in their effort to reach the Nepali community. They have found alternate premises and have moved there. WE are thankful to God for our partnership. Please pray that the Gospel will continue to flourish among them. 
+
 **Room bookings**
 
 1. Kindly adhere to the Stewardship Policy and the room booking procedure. 
