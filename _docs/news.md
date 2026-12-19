@@ -35,6 +35,9 @@ Celebrate the joy of Christmas morning with us! Come and rejoice in the birth of
 ### NewGen Summer Program 
   <img width="236" alt="NewGen Summer Program" src="https://github.com/stgeorgeshurstville/bulletin/blob/main/images/newgen%20summer%20program.png">
 
+### Who to talk to about things at church
+  <img width="236" alt="Who to talk to about things at church" src="https://github.com/stgeorgeshurstville/bulletin/blob/6b0f018002ead396f86f5c2770762f1ae25211d0/images/who%20to%20contact%20at%20church.png">
+  
 **Room bookings**
 
 1. Kindly adhere to the Stewardship Policy and the room booking procedure. 
