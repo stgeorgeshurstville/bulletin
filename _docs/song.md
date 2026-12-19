@@ -132,45 +132,61 @@ CCLI 174113 (streaming licence)</p>
 <p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
 CCLI 174113 (streaming licence)</p>
 
-### Song 3: O Lord My Rock & My Redeemer<br>
+### Song 3: There is a Hope<br>
 
-O Lord, my Rock and my Redeemer<br>
-Greatest treasure of my longing soul<br>
-My God, like You there is no other<br>
-True delight is found in You alone<br>
-
-Your grace, a well too deep to fathom<br>
-Your love exceeds the heaven's reach<br>
-Your truth, a fount of perfect wisdom<br>
-My highest good and my unending need<br>
-
-O Lord, my Rock and my Redeemer<br>
-Strong defender of my weary heart<br>
-My sword to fight the cruel deceiver<br>
-And my shield against his hateful darts<br>
-
-My song, when enemies surround me<br>
-My hope, when tides of sorrow rise<br>
-My joy, when trials are abounding<br>
-Your faithfulness, my refuge in the night<br>
-
-O Lord, my Rock and my Redeemer<br>
-Gracious Savior of my ruined life<br>
-My guilt and cross laid on Your shoulders<br>
-In my place You suffered bled and died<br>
-
-You rose, the grave and death are conquered<br>
-You broke my bonds of sin and shame<br>
-You rose, the grave and death are conquered<br>
-You broke my bonds of sin and shame<br>
-O Lord, my Rock and my Redeemer<br>
-May all my days bring glory to Your Name<br>
-May all my days bring glory to Your Name<br>
-
-Nathan Stiff; © Sovereign Grace Worship; 2017<br>
-CCLI 62951 (main copyright licence)<br>
-CCLI 174113 (streaming licence)<br>
-
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 1</p>
+<p style="margin:0;line-height:1.5;">Maker of the heavens and earth<br>
+Exalted by the roar of a multitude<br>
+“Salvation and glory and power<br>
+belong to our God”.</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 2</p>
+<p style="margin:0;line-height:1.5;">The cry of hallelujah resounds<br>
+The fullness of time shows his victory<br>
+Justice and truth are revealed<br>
+his wisdom adored</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
+<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
+Hallelujah the Almighty reigns!<br>
+Let us all rejoice and give him all our praise, our praise.</p>
+</div>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
+Hallelujah to the God of power!<br>
+The people of the Lord are ready to see their king,<br>
+Jesus! Jesus!</p>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 3</p>
+<p style="margin:0;line-height:1.5;">Praise the Lord you servants of God<br>
+All who fear him come, whether small or great.<br>
+Fall before his throne in awe<br>
+And worship him</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 4</p>
+<p style="margin:0;line-height:1.5;">Blessed are those who will feast<br>
+The glorious banquet of God himself<br>
+The wedding of the Lamb has come,<br>
+His bride is now here.</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
+<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
+Hallelujah the Almighty reigns!<br>
+Let us all rejoice and give him all our praise, our praise.</p>
+</div>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
+Hallelujah to the God of power!<br>
+The people of the Lord are ready to see their king,<br>
+Jesus! Jesus!<br>
+Jesus! Jesus!</p>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI Song # 4512716 © 2003 Mark Peterson</p>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
+CCLI 174113 (streaming licence)</p>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
+CCLI 174113 (streaming licence)</p>
 
 ### Song 4: Abide<br>
 
