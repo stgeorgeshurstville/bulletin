@@ -29,6 +29,10 @@ Celebrate the joy of Christmas morning with us! Come and rejoice in the birth of
 * **Where:** The Chapel, St George's Hurstville Anglican Church (2 The Avenue, Hurstville)
 * **Parking:** Street parking or the council car park at 7–11 The Avenue.
 
+### Adopt A Street 
+
+  <img width="236" alt="Screenshot 2023-07-01 134203" src="https://github.com/stgeorgeshurstville/bulletin/assets/119166299/b540ac1c-0ba4-481e-90a5-5464939f7e4c">
+
 ### Stewardship 
 
 The PC encourages all Church members to respect all staff and Church policies and procedures inclusive of the Stewardship Policy and the room booking system. The PC supports all staff in undertaking such reasonable <br>enforcement action as may be required to protect Church staff and assets and give effect to Church policies and procedures.
