@@ -188,66 +188,59 @@ CCLI 174113 (streaming licence)</p>
 <p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
 CCLI 174113 (streaming licence)</p>
 
-### Song 4: Abide<br>
+### Song 4: Joy To The World<br>
 
-For my waking breath<br>
-For my daily bread<br>
-I depend on You<br>
-I depend on You<br>
-
-For the sun to rise<br>
-For my sleep at night<br>
-Lord, I depend on You<br>
-I depend on You<br>
-
-You're the Way, the Truth, and the Life<br>
-You're the well that never runs dry<br>
-I'm the branch and You are the vine<br>
-Draw me close and teach me to abide<br>
-Be my strength, my song in the night<br>
-Be my all, my treasure, my prize<br>
-I am Yours, forever You're mine<br>
-Draw me close and teach me to abide<br>
-
-Where the Spirit leads<br>
-As I'm following<br>
-Oh, I depend on You<br>
-Yes, I depend on You<br>
-
-For the victories<br>
-Still in front of me<br>
-Oh, I depend on You<br>
-Yes, I depend on You<br>
-
-You're the Way, the Truth, and the Life<br>
-You're the well that never runs dry<br>
-I'm the branch and You are the vine<br>
-Draw me close and teach me to abide<br>
-Be my strength, my song in the night<br>
-Be my all, my treasure, my prize<br>
-I am Yours, forever You're mine<br>
-Draw me close and teach me to abide<br>
-
-When I pass through death<br>
-As I enter rest<br>
-I depend on You<br>
-I depend on You<br>
-
-For eternal life<br>
-To be raised with Christ<br>
-I depend on You<br>
-Jesus!  I depend on You<br>
-
-You're the Way, the Truth, and the Life<br>
-You're the well that never runs dry<br>
-I'm the branch and You are the vine<br>
-Draw me close and teach me to abide<br>
-Be my strength, my song in the night<br>
-Be my all, my treasure, my prize<br>
-I am Yours, forever You're mine <br>
-Draw me close and teach me to abide<br>
-
-Aaron Keyes / Aaron Williams / Jake Fauber; © Integrity Music; 2021<br>
-CCLI 62951 (main copyright licence)<br>
-CCLI 174113 (streaming licence)<br>
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 1</p>
+<p style="margin:0;line-height:1.5;">Maker of the heavens and earth<br>
+Exalted by the roar of a multitude<br>
+“Salvation and glory and power<br>
+belong to our God”.</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 2</p>
+<p style="margin:0;line-height:1.5;">The cry of hallelujah resounds<br>
+The fullness of time shows his victory<br>
+Justice and truth are revealed<br>
+his wisdom adored</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
+<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
+Hallelujah the Almighty reigns!<br>
+Let us all rejoice and give him all our praise, our praise.</p>
+</div>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
+Hallelujah to the God of power!<br>
+The people of the Lord are ready to see their king,<br>
+Jesus! Jesus!</p>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 3</p>
+<p style="margin:0;line-height:1.5;">Praise the Lord you servants of God<br>
+All who fear him come, whether small or great.<br>
+Fall before his throne in awe<br>
+And worship him</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 4</p>
+<p style="margin:0;line-height:1.5;">Blessed are those who will feast<br>
+The glorious banquet of God himself<br>
+The wedding of the Lamb has come,<br>
+His bride is now here.</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
+<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
+Hallelujah the Almighty reigns!<br>
+Let us all rejoice and give him all our praise, our praise.</p>
+</div>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
+Hallelujah to the God of power!<br>
+The people of the Lord are ready to see their king,<br>
+Jesus! Jesus!<br>
+Jesus! Jesus!</p>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI Song # 4512716 © 2003 Mark Peterson</p>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
+CCLI 174113 (streaming licence)</p>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
+CCLI 174113 (streaming licence)</p>
 
