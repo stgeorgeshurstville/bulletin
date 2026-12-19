@@ -30,12 +30,10 @@ Celebrate the joy of Christmas morning with us! Come and rejoice in the birth of
 * **Parking:** Street parking or the council car park at 7–11 The Avenue.
 
 ### Adopt A Street 
-
   <img width="236" alt="adopt a street" src="https://github.com/stgeorgeshurstville/bulletin/blob/main/images/adopt%20a%20street.png">
 
-### Stewardship 
-
-The PC encourages all Church members to respect all staff and Church policies and procedures inclusive of the Stewardship Policy and the room booking system. The PC supports all staff in undertaking such reasonable <br>enforcement action as may be required to protect Church staff and assets and give effect to Church policies and procedures.
+### NewGen Summer Program 
+  <img width="236" alt="NewGen Summer Program" src="https://github.com/stgeorgeshurstville/bulletin/blob/main/images/newgen%20summer%20program.png">
 
 **Room bookings**
 
