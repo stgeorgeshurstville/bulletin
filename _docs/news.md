@@ -7,8 +7,6 @@ order: 5
 
 | Date | Event | Time |
 | ---- | ---- | ---- |
-| Saturday 12 December | 2026 Christmas Market | 4:30pm - 7:30pm |
-| Sunday 13 December | Service of Carols & Lessons | 9:30am |
 | Friday 25 December | Christmas Day Service | 9:30am |
 | Every Friday | The Bridge | 6:00PM - 7:30PM |
 
