@@ -31,7 +31,7 @@ Celebrate the joy of Christmas morning with us! Come and rejoice in the birth of
 
 ### Adopt A Street 
 
-  <img width="236" alt="adopt a street" src="https://github.com/stgeorgeshurstville/bulletin/assets/119166299/b540ac1c-0ba4-481e-90a5-5464939f7e4c">
+  <img width="236" alt="adopt a street" src="images/adopt a street.png">
 
 ### Stewardship 
 
