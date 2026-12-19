@@ -4,18 +4,18 @@ order: 1
 ---
 
 ## 9:30am 
-1. Jesus Thank You
-2. Surrender All
-3. O Lord My Rock & My Redeemer
-4. Abide
+1. Hallelujah to the Kings of Kings
+2. Look To The Skies
+3. There is a Hope
+4. Joy To The World
 
 **Scroll below for 9:30am song lyrics**
 
 ## 4:00pm
-1. Rise my soul, The Lord is risen 
-2. Ancient of Days
-3. No Other Name
-4. You Alone
+1. Joy to the world
+2. By Faith
+3. O come all you unfaithful
+4. Creation Awaits
 
 
 ## 9:30am Song Lyrics <br>
