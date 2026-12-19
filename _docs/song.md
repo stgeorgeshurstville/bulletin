@@ -22,59 +22,61 @@ order: 1
 
 ### Song 1: Jesus Thank You<br>
 
-VERSE 1<br>
-The mystery of the cross I cannot comprehend<br>
-The agonies of Calvary<br>
-You the perfect Holy One, crushed Your Son<br>
-Who drank the bitter cup reserved for me<br>
-
-CHORUS<br>
-Your blood has washed away my sin<br>
-Jesus, thank You<br>
-The Father’s wrath completely satisfied<br>
-Jesus, thank You<br>
-Once Your enemy, now seated at Your table<br>
-Jesus, thank You<br>
-
-VERSE 2<br>
-By Your perfect sacrifice I’ve been brought near<br>
-Your enemy You’ve made Your friend<br>
-Pouring out the riches of Your glorious grace<br>
-Your mercy and Your kindness know no end<br>
-
-CHORUS<br>
-Your blood has washed away my sin<br>
-Jesus, thank You<br>
-The Father’s wrath completely satisfied<br>
-Jesus, thank You<br>
-Once Your enemy, now seated at Your table<br>
-Jesus, thank You<br>
-
-BRIDGE<br>
-Lover of my soul<br>
-I want to live for You<br>
-Lover of my soul<br>
-I want to live for You<br>
-
-Lover of my soul<br>
-I want to live for You<br>
-Lover of my soul<br>
-I want to live for You!<br>
-
-CHORUS<br>
-Your blood has washed away my sin<br>
-Jesus, thank You<br>
-The Father’s wrath completely satisfied<br>
-Jesus, thank You<br>
-Once Your enemy, now seated at Your table<br>
-Jesus, thank You<br>
-
-
-
-Pat Sczebel. © 2003; Sovereign Grace<br>
-CCLI 62951 (main copyright licence)<br>
-CCLI 174113 (streaming licence)<br>
-
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 1</p>
+<p style="margin:0;line-height:1.5;">Maker of the heavens and earth<br>
+Exalted by the roar of a multitude<br>
+“Salvation and glory and power<br>
+belong to our God”.</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 2</p>
+<p style="margin:0;line-height:1.5;">The cry of hallelujah resounds<br>
+The fullness of time shows his victory<br>
+Justice and truth are revealed<br>
+his wisdom adored</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
+<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
+Hallelujah the Almighty reigns!<br>
+Let us all rejoice and give him all our praise, our praise.</p>
+</div>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
+Hallelujah to the God of power!<br>
+The people of the Lord are ready to see their king,<br>
+Jesus! Jesus!</p>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 3</p>
+<p style="margin:0;line-height:1.5;">Praise the Lord you servants of God<br>
+All who fear him come, whether small or great.<br>
+Fall before his throne in awe<br>
+And worship him</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 4</p>
+<p style="margin:0;line-height:1.5;">Blessed are those who will feast<br>
+The glorious banquet of God himself<br>
+The wedding of the Lamb has come,<br>
+His bride is now here.</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
+<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
+Hallelujah the Almighty reigns!<br>
+Let us all rejoice and give him all our praise, our praise.</p>
+</div>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
+Hallelujah to the God of power!<br>
+The people of the Lord are ready to see their king,<br>
+Jesus! Jesus!<br>
+Jesus! Jesus!</p>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI Song # 4512716 © 2003 Mark Peterson</p>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
+CCLI 174113 (streaming licence)</p>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
+CCLI 174113 (streaming licence)</p>
+</body>
+</html>
 
 ### Song 2: Surrender All<br>
 
