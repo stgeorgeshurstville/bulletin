@@ -75,8 +75,6 @@ Jesus! Jesus!</p>
 CCLI 174113 (streaming licence)</p>
 <p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
 CCLI 174113 (streaming licence)</p>
-</body>
-</html>
 
 ### Song 2: Surrender All<br>
 
