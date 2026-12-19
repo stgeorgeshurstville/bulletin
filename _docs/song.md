@@ -76,68 +76,61 @@ CCLI 174113 (streaming licence)</p>
 <p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
 CCLI 174113 (streaming licence)</p>
 
-### Song 2: Surrender All<br>
+### Song 2: Look To The Skies<br>
 
-Verse 1<br>
-Jesus I come<br>
-Broken to You<br>
-Spirit of God<br>
-Make me anew<br>
-
-For Your light has shone<br>
-In my darkest place<br>
-And Your blood has made me clean<br>
-
-Chorus<br>
-Now all the world I’ll count as loss<br>
-For the sake of You My Saviour<br>
-As I fall before Your cross<br>
-And surrender all<br>
-
-Verse 2<br>
-Jesus my Lord<br>
-Broken for me<br>
-Pierced for my sins<br>
-Nailed to the tree<br>
-
-For amazing grace<br>
-Stepped into my place<br>
-Took the punishment for me<br>
-
-Chorus<br>
-Now all the world I’ll count as loss<br>
-For the sake of You My Saviour<br>
-As I fall before Your cross<br>
-And surrender all<br>
-
-Bridge 1<br>
-And now You reign<br>
-You’ve risen from the grave<br>
-Lord come again<br>
-
-And now You reign<br>
-You’ve risen from the grave<br>
-Lord come again<br>
-
-Bridge 2<br>
-I surrender All, I surrender all<br>
-All to Thee my blessed Saviour <br>
-I surrender all<br>
-
-I surrender All, I surrender all<br>
-All to Thee my blessed Saviour <br>
-I surrender all<br>
-
-Chorus<br>
-Now all the world I’ll count as loss<br>
-For the sake of You My Saviour<br>
-As I fall before Your cross<br>
-And surrender all<br>
-
-© 2009 Hodge, Trevor<br>
-CCLI 62951 (main copyright licence)<br>
-CCLI 174113 (streaming licence)<br>
-
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 1</p>
+<p style="margin:0;line-height:1.5;">Maker of the heavens and earth<br>
+Exalted by the roar of a multitude<br>
+“Salvation and glory and power<br>
+belong to our God”.</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 2</p>
+<p style="margin:0;line-height:1.5;">The cry of hallelujah resounds<br>
+The fullness of time shows his victory<br>
+Justice and truth are revealed<br>
+his wisdom adored</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
+<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
+Hallelujah the Almighty reigns!<br>
+Let us all rejoice and give him all our praise, our praise.</p>
+</div>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
+Hallelujah to the God of power!<br>
+The people of the Lord are ready to see their king,<br>
+Jesus! Jesus!</p>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 3</p>
+<p style="margin:0;line-height:1.5;">Praise the Lord you servants of God<br>
+All who fear him come, whether small or great.<br>
+Fall before his throne in awe<br>
+And worship him</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Verse 4</p>
+<p style="margin:0;line-height:1.5;">Blessed are those who will feast<br>
+The glorious banquet of God himself<br>
+The wedding of the Lamb has come,<br>
+His bride is now here.</p>
+</div>
+<div style="margin-bottom:1.5rem;">
+<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
+<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
+Hallelujah the Almighty reigns!<br>
+Let us all rejoice and give him all our praise, our praise.</p>
+</div>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
+Hallelujah to the God of power!<br>
+The people of the Lord are ready to see their king,<br>
+Jesus! Jesus!<br>
+Jesus! Jesus!</p>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI Song # 4512716 © 2003 Mark Peterson</p>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
+CCLI 174113 (streaming licence)</p>
+<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
+CCLI 174113 (streaming licence)</p>
 
 ### Song 3: O Lord My Rock & My Redeemer<br>
 
