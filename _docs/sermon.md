@@ -20,42 +20,64 @@ order: 2
 ### Prayer
 Dear God, thank you for letting us know you. Please help us learn from your word. Help us to serve and praise you. **Amen!**
 
-### Acts 9:1-31 (NIV)
+### Acts 13:14-52 (NIV)
 
-Meanwhile, Saul was still breathing out murderous threats against the Lord’s disciples. He went to the high priest ² and asked him for letters to the synagogues in Damascus, so that if he found any there who belonged to the Way, whether men or women, he might take them as prisoners to Jerusalem. ³ As he neared Damascus on his journey, suddenly a light from heaven flashed around him. ⁴ He fell to the ground and heard a voice say to him, “Saul, Saul, why do you persecute me?”
+¹⁴ From Perga they went on to Pisidian Antioch. On the Sabbath they entered the synagogue and sat down. ¹⁵ After the reading from the Law and the Prophets, the leaders of the synagogue sent word to them, saying, “Brothers, if you have a word of exhortation for the people, please speak.”
 
-⁵ “Who are you, Lord?” Saul asked.
+¹⁶ Standing up, Paul motioned with his hand and said: “Fellow Israelites and you Gentiles who worship God, listen to me! ¹⁷ The God of the people of Israel chose our ancestors; he made the people prosper during their stay in Egypt; with mighty power he led them out of that country; ¹⁸ for about forty years he endured their conduct in the wilderness; ¹⁹ and he overthrew seven nations in Canaan, giving their land to his people as their inheritance. ²⁰ All this took about ⁴⁵⁰ years.
 
-“I am Jesus, whom you are persecuting,” he replied. ⁶ “Now get up and go into the city, and you will be told what you must do.”
+“After this, God gave them judges until the time of Samuel the prophet. ²¹ Then the people asked for a king, and he gave them Saul son of Kish, of the tribe of Benjamin, who ruled forty years. ²² After removing Saul, he made David their king. God testified concerning him: ‘I have found David son of Jesse, a man after my own heart; he will do everything I want him to do.’
 
-⁷ The men traveling with Saul stood there speechless; they heard the sound but did not see anyone. ⁸ Saul got up from the ground, but when he opened his eyes he could see nothing. So they led him by the hand into Damascus. ⁹ For three days he was blind, and did not eat or drink anything.
+²³ “From this man’s descendants God has brought to Israel the Savior Jesus, as he promised. ²⁴ Before the coming of Jesus, John preached repentance and baptism to all the people of Israel. ²⁵ As John was completing his work, he said: ‘Who do you suppose I am? I am not the one you are looking for. But there is one coming after me whose sandals I am not worthy to untie.’
 
-¹⁰ In Damascus there was a disciple named Ananias. The Lord called to him in a vision, “Ananias!”
+²⁶ “Fellow children of Abraham and you God-fearing Gentiles, it is to us that this message of salvation has been sent. ²⁷ The people of Jerusalem and their rulers did not recognize Jesus, yet in condemning him they fulfilled the words of the prophets that are read every Sabbath. ²⁸ Though they found no proper ground for a death sentence, they asked Pilate to have him executed. ²⁹ When they had carried out all that was written about him, they took him down from the cross and laid him in a tomb. ³⁰ But God raised him from the dead, ³¹ and for many days he was seen by those who had traveled with him from Galilee to Jerusalem. They are now his witnesses to our people.
 
-“Yes, Lord,” he answered.
+³² “We tell you the good news: What God promised our ancestors ³³ he has fulfilled for us, their children, by raising up Jesus. As it is written in the second Psalm:
 
-¹¹ The Lord told him, “Go to the house of Judas on Straight Street and ask for a man from Tarsus named Saul, for he is praying. ¹² In a vision he has seen a man named Ananias come and place his hands on him to restore his sight.”
+“‘You are my son;
+today I have become your father.’ 
 
-¹³ “Lord,” Ananias answered, “I have heard many reports about this man and all the harm he has done to your holy people in Jerusalem. ¹⁴ And he has come here with authority from the chief priests to arrest all who call on your name.”
+³⁴ God raised him from the dead so that he will never be subject to decay. As God has said,
 
-¹⁵ But the Lord said to Ananias, “Go! This man is my chosen instrument to proclaim my name to the Gentiles and their kings and to the people of Israel. ¹⁶ I will show him how much he must suffer for my name.”
+“‘I will give you the holy and sure blessings promised to David.’ 
 
-¹⁷ Then Ananias went to the house and entered it. Placing his hands on Saul, he said, “Brother Saul, the Lord—Jesus, who appeared to you on the road as you were coming here—has sent me so that you may see again and be filled with the Holy Spirit.” ¹⁸ Immediately, something like scales fell from Saul’s eyes, and he could see again. He got up and was baptized, ¹⁹ and after taking some food, he regained his strength.
+³⁵ So it is also stated elsewhere:
 
-Saul spent several days with the disciples in Damascus. ²⁰ At once he began to preach in the synagogues that Jesus is the Son of God. ²¹ All those who heard him were astonished and asked, “Isn’t he the man who raised havoc in Jerusalem among those who call on this name? And hasn’t he come here to take them as prisoners to the chief priests?” ²² Yet Saul grew more and more powerful and baffled the Jews living in Damascus by proving that Jesus is the Messiah.
+“‘You will not let your holy one see decay.’ 
 
-²³ After many days had gone by, there was a conspiracy among the Jews to kill him, ²⁴ but Saul learned of their plan. Day and night they kept close watch on the city gates in order to kill him. ²⁵ But his followers took him by night and lowered him in a basket through an opening in the wall.
+³⁶ “Now when David had served God’s purpose in his own generation, he fell asleep; he was buried with his ancestors and his body decayed. ³⁷ But the one whom God raised from the dead did not see decay.
 
-²⁶ When he came to Jerusalem, he tried to join the disciples, but they were all afraid of him, not believing that he really was a disciple. ²⁷ But Barnabas took him and brought him to the apostles. He told them how Saul on his journey had seen the Lord and that the Lord had spoken to him, and how in Damascus he had preached fearlessly in the name of Jesus. ²⁸ So Saul stayed with them and moved about freely in Jerusalem, speaking boldly in the name of the Lord. ²⁹ He talked and debated with the Hellenistic Jews, but they tried to kill him. ³⁰ When the believers learned of this, they took him down to Caesarea and sent him off to Tarsus.
+³⁸ “Therefore, my friends, I want you to know that through Jesus the forgiveness of sins is proclaimed to you. ³⁹ Through him everyone who believes is set free from every sin, a justification you were not able to obtain under the law of Moses. ⁴⁰ Take care that what the prophets have said does not happen to you:
 
-³¹ Then the church throughout Judea, Galilee and Samaria enjoyed a time of peace and was strengthened. Living in the fear of the Lord and encouraged by the Holy Spirit, it increased in numbers.
+⁴¹ 
+“‘Look, you scoffers,
+wonder and perish,
+for I am going to do something in your days
+that you would never believe,
+even if someone told you.’ ”
+
+⁴² As Paul and Barnabas were leaving the synagogue, the people invited them to speak further about these things on the next Sabbath. ⁴³ When the congregation was dismissed, many of the Jews and devout converts to Judaism followed Paul and Barnabas, who talked with them and urged them to continue in the grace of God.
+
+⁴⁴ On the next Sabbath almost the whole city gathered to hear the word of the Lord. ⁴⁵ When the Jews saw the crowds, they were filled with jealousy. They began to contradict what Paul was saying and heaped abuse on him.
+
+⁴⁶ Then Paul and Barnabas answered them boldly: “We had to speak the word of God to you first. Since you reject it and do not consider yourselves worthy of eternal life, we now turn to the Gentiles. ⁴⁷ For this is what the Lord has commanded us:
+
+“‘I have made you a light for the Gentiles,
+that you may bring salvation to the ends of the earth.’ ”
+
+⁴⁸ When the Gentiles heard this, they were glad and honored the word of the Lord; and all who were appointed for eternal life believed.
+
+⁴⁹ The word of the Lord spread through the whole region. ⁵⁰ But the Jewish leaders incited the God-fearing women of high standing and the leading men of the city. They stirred up persecution against Paul and Barnabas, and expelled them from their region. ⁵¹ So they shook the dust off their feet as a warning to them and went to Iconium. ⁵² And the disciples were filled with joy and with the Holy Spirit.
 
 ## Sermon Outline
 ### 
-- Who was Saul? (vv. 1–2)
-- What happened to him? (vv. 3–9)
-- What changed? — (vv. 10–20)
-- Who did he become? — (vv. 20–31)
+- Joy to the world
+- Backstory 
+- The war against God vv.17-22
+- God fights back vv.23-37
+- While there is still time vv.38-41
+- Deconstructing our Christmas 
+
 
 
 
