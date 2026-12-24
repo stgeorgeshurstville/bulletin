@@ -6,6 +6,7 @@ order: 4
 ## Collect
 We beseech you, Lord pour your grace into our hearts; that, as we have known the incarnation of your Son Jesus Christ by the message of an angel, so by his cross and passion we may be brought to the glory of his resurrection, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. **Amen.**
 
+## Prayer
 Leader: Let us declare our faith in the Saviour who has come and is coming again. Do you believe in God the Father?
 
 **All: We believe in God the Father Almighty, Creator of heaven and earth, who made all things good and keeps every promise.**
