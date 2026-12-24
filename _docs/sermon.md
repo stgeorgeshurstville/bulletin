@@ -20,7 +20,7 @@ order: 2
 ### Prayer
 Dear God, thank you for letting us know you. Please help us learn from your word. Help us to serve and praise you. **Amen!**
 
-###Luke 2:22-40 (NIV)
+### Luke 2:22-40 (NIV)
 
 ²² When the time came for the purification rites required by the Law of Moses, Joseph and Mary took him to Jerusalem to present him to the Lord ²³ (as it is written in the Law of the Lord, “Every firstborn male is to be consecrated to the Lord” ), ²⁴ and to offer a sacrifice in keeping with what is said in the Law of the Lord: “a pair of doves or two young pigeons.” 
 
