@@ -21,19 +21,19 @@ Leader: Father, you know the weight of a world still under the curse. Today we p
 
 We pray for your Church across the world—especially where believers are tired, discouraged, or persecuted. Sustain them by your Spirit, and make us bold to hold out the gospel of our Saviour while the door of mercy remains open.
 Lord, in your mercy,
-**All: hear our prayer.**
+<br>**All: hear our prayer.**
 
 We pray for our world and our leaders—for places torn by war, greed, and disaster. Give wisdom to those who govern, and strengthen those who care for the vulnerable and protect the weak.
 Lord, in your mercy,
-**All: hear our prayer.**
+<br>**All: hear our prayer.**
 
 We pray for everyone carrying the heaviness of toil, illness, ageing, grief, or loneliness this Christmas. When our strength fails and our bodies remind us we are dust, anchor us in the promise that Christ will return to wipe away every tear and raise us to glory.
 Lord, in your mercy,
-**All: hear our prayer.**
+<br>**All: hear our prayer.**
 
 We pray for our families, friends, and neighbours in Hurstville and beyond who do not yet know Jesus. Move them beyond the sentiment of Christmas to see him as their Saviour and coming King.
 Lord, in your mercy,
-**All: hear our prayer.**
+<br>**All: hear our prayer.**
 
 Leader: Keep us watchful, hopeful, and joyful until faith becomes sight. We pray in the name of Jesus, using the words he taught us:
 
