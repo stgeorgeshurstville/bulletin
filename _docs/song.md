@@ -110,7 +110,7 @@ CCLI 62951 (main copyright licence)
 CCLI 174113 (streaming licence)
 Original words (v. 1) by Placide Cappeau. Translated by John S. Dwight. Music by Adolphe C. Adams (1847). Add. words (v. 2-3) by Kevin Hartnett. © 2014 Sovereign Grace Worship CCLI #7031877
 
-## Song 4 (4pm): Jesus Saves
+## Song 4: Jesus Saves
 The world belongs to God
 <br>He spoke and there it was
 <br>Though it was very good
