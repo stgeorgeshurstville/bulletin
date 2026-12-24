@@ -38,19 +38,19 @@ Lord, in your mercy,
 Leader: Keep us watchful, hopeful, and joyful until faith becomes sight. We pray in the name of Jesus, using the words he taught us:
 
 **All: [The Lord’s Prayer]
-Our Father in heaven,
-hallowed be your name,
-your kingdom come,
-your will be done,
-on earth as in heaven.
-Give us today our daily bread.
-Forgive us our sins
-as we forgive those who sin against us.
-Lead us not into temptation
-but deliver us from evil.
-For the kingdom, the power, and the glory are yours
-now and for ever.
-Amen.**
+<br>Our Father in heaven,
+<br>hallowed be your name,
+<br>your kingdom come,
+<br>your will be done,
+<br>on earth as in heaven.
+<br>Give us today our daily bread.
+<br>Forgive us our sins
+<br>as we forgive those who sin against us.
+<br>Lead us not into temptation
+<br>but deliver us from evil.
+<br>For the kingdom, the power, and the glory are yours
+<br>now and for ever.
+<br>Amen.**
 
 <!--
 COMMENTED OUT FOR CHRISTMAS SERVICES
