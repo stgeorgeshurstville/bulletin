@@ -20,63 +20,31 @@ order: 2
 ### Prayer
 Dear God, thank you for letting us know you. Please help us learn from your word. Help us to serve and praise you. **Amen!**
 
-### Acts 13:14-52 (NIV)
+###Luke 2:22-40 (NIV)
 
-¹⁴ From Perga they went on to Pisidian Antioch. On the Sabbath they entered the synagogue and sat down. ¹⁵ After the reading from the Law and the Prophets, the leaders of the synagogue sent word to them, saying, “Brothers, if you have a word of exhortation for the people, please speak.”
+²² When the time came for the purification rites required by the Law of Moses, Joseph and Mary took him to Jerusalem to present him to the Lord ²³ (as it is written in the Law of the Lord, “Every firstborn male is to be consecrated to the Lord” ), ²⁴ and to offer a sacrifice in keeping with what is said in the Law of the Lord: “a pair of doves or two young pigeons.” 
 
-¹⁶ Standing up, Paul motioned with his hand and said: “Fellow Israelites and you Gentiles who worship God, listen to me! ¹⁷ The God of the people of Israel chose our ancestors; he made the people prosper during their stay in Egypt; with mighty power he led them out of that country; ¹⁸ for about forty years he endured their conduct in the wilderness; ¹⁹ and he overthrew seven nations in Canaan, giving their land to his people as their inheritance. ²⁰ All this took about ⁴⁵⁰ years.
+²⁵ Now there was a man in Jerusalem called Simeon, who was righteous and devout. He was waiting for the consolation of Israel, and the Holy Spirit was on him. ²⁶ It had been revealed to him by the Holy Spirit that he would not die before he had seen the Lord’s Messiah. ²⁷ Moved by the Spirit, he went into the temple courts. When the parents brought in the child Jesus to do for him what the custom of the Law required, ²⁸ Simeon took him in his arms and praised God, saying:
 
-“After this, God gave them judges until the time of Samuel the prophet. ²¹ Then the people asked for a king, and he gave them Saul son of Kish, of the tribe of Benjamin, who ruled forty years. ²² After removing Saul, he made David their king. God testified concerning him: ‘I have found David son of Jesse, a man after my own heart; he will do everything I want him to do.’
+²⁹ “Sovereign Lord, as you have promised,
+<br>you may now dismiss your servant in peace.
+<br>³⁰ For my eyes have seen your salvation,
+<br>³¹ which you have prepared in the sight of all nations:
+<br>³² a light for revelation to the Gentiles,
+<br>and the glory of your people Israel.”
 
-²³ “From this man’s descendants God has brought to Israel the Savior Jesus, as he promised. ²⁴ Before the coming of Jesus, John preached repentance and baptism to all the people of Israel. ²⁵ As John was completing his work, he said: ‘Who do you suppose I am? I am not the one you are looking for. But there is one coming after me whose sandals I am not worthy to untie.’
+³³ The child’s father and mother marveled at what was said about him. ³⁴ Then Simeon blessed them and said to Mary, his mother: “This child is destined to cause the falling and rising of many in Israel, and to be a sign that will be spoken against, ³⁵ so that the thoughts of many hearts will be revealed. And a sword will pierce your own soul too.”
 
-²⁶ “Fellow children of Abraham and you God-fearing Gentiles, it is to us that this message of salvation has been sent. ²⁷ The people of Jerusalem and their rulers did not recognize Jesus, yet in condemning him they fulfilled the words of the prophets that are read every Sabbath. ²⁸ Though they found no proper ground for a death sentence, they asked Pilate to have him executed. ²⁹ When they had carried out all that was written about him, they took him down from the cross and laid him in a tomb. ³⁰ But God raised him from the dead, ³¹ and for many days he was seen by those who had traveled with him from Galilee to Jerusalem. They are now his witnesses to our people.
+³⁶ There was also a prophet, Anna, the daughter of Penuel, of the tribe of Asher. She was very old; she had lived with her husband seven years after her marriage, ³⁷ and then was a widow until she was eighty-four. She never left the temple but worshiped night and day, fasting and praying. ³⁸ Coming up to them at that very moment, she gave thanks to God and spoke about the child to all who were looking forward to the redemption of Jerusalem.
 
-³² “We tell you the good news: What God promised our ancestors ³³ he has fulfilled for us, their children, by raising up Jesus. As it is written in the second Psalm:
-
-“‘You are my son;
-today I have become your father.’ 
-
-³⁴ God raised him from the dead so that he will never be subject to decay. As God has said,
-
-“‘I will give you the holy and sure blessings promised to David.’ 
-
-³⁵ So it is also stated elsewhere:
-
-“‘You will not let your holy one see decay.’ 
-
-³⁶ “Now when David had served God’s purpose in his own generation, he fell asleep; he was buried with his ancestors and his body decayed. ³⁷ But the one whom God raised from the dead did not see decay.
-
-³⁸ “Therefore, my friends, I want you to know that through Jesus the forgiveness of sins is proclaimed to you. ³⁹ Through him everyone who believes is set free from every sin, a justification you were not able to obtain under the law of Moses. ⁴⁰ Take care that what the prophets have said does not happen to you:
-
-⁴¹ 
-“‘Look, you scoffers,
-wonder and perish,
-for I am going to do something in your days
-that you would never believe,
-even if someone told you.’ ”
-
-⁴² As Paul and Barnabas were leaving the synagogue, the people invited them to speak further about these things on the next Sabbath. ⁴³ When the congregation was dismissed, many of the Jews and devout converts to Judaism followed Paul and Barnabas, who talked with them and urged them to continue in the grace of God.
-
-⁴⁴ On the next Sabbath almost the whole city gathered to hear the word of the Lord. ⁴⁵ When the Jews saw the crowds, they were filled with jealousy. They began to contradict what Paul was saying and heaped abuse on him.
-
-⁴⁶ Then Paul and Barnabas answered them boldly: “We had to speak the word of God to you first. Since you reject it and do not consider yourselves worthy of eternal life, we now turn to the Gentiles. ⁴⁷ For this is what the Lord has commanded us:
-
-“‘I have made you a light for the Gentiles,
-that you may bring salvation to the ends of the earth.’ ”
-
-⁴⁸ When the Gentiles heard this, they were glad and honored the word of the Lord; and all who were appointed for eternal life believed.
-
-⁴⁹ The word of the Lord spread through the whole region. ⁵⁰ But the Jewish leaders incited the God-fearing women of high standing and the leading men of the city. They stirred up persecution against Paul and Barnabas, and expelled them from their region. ⁵¹ So they shook the dust off their feet as a warning to them and went to Iconium. ⁵² And the disciples were filled with joy and with the Holy Spirit.
+³⁹ When Joseph and Mary had done everything required by the Law of the Lord, they returned to Galilee to their own town of Nazareth. ⁴⁰ And the child grew and became strong; he was filled with wisdom, and the grace of God was on him.
 
 ## Sermon Outline
 ### 
-- Joy to the world
-- Backstory 
-- The war against God vv.17-22
-- God fights back vv.23-37
-- While there is still time vv.38-41
-- Deconstructing our Christmas 
+- Learning from people with no hope and joy 
+- Planning is not hope 
+- Watching from a prison cell 
+- Joy is defiance 
 
 
 
