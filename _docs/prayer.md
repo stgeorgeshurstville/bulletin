@@ -6,8 +6,55 @@ order: 4
 ## Collect
 We beseech you, Lord pour your grace into our hearts; that, as we have known the incarnation of your Son Jesus Christ by the message of an angel, so by his cross and passion we may be brought to the glory of his resurrection, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. **Amen.**
 
+Leader: Let us declare our faith in the Saviour who has come and is coming again. Do you believe in God the Father?
 
----
+**All: We believe in God the Father Almighty, Creator of heaven and earth, who made all things good and keeps every promise.**
+
+Leader: Do you believe in Jesus Christ, his Son?
+
+**All: We believe in Jesus Christ, his only Son, our Lord: born of the virgin Mary, fully God and fully human. He entered our fallen world to save us from sin, the curse, and death. He lived without sin, died on the cross in our place, rose victorious from the dead, and ascended to heaven. From there he will come again in glory to judge the living and the dead, to make all things new, and his kingdom will never end.**
+
+Leader: Do you believe in the Holy Spirit?
+
+**All: We believe in the Holy Spirit, who opens our eyes to see Jesus as our Saviour, joins us together across every generation, and keeps us steadfast while we wait for his return. Amen.
+Leader: Father, you know the weight of a world still under the curse. Today we pray as a people who look back to the manger and the cross, and forward to the day Christ returns.**
+
+We pray for your Church across the world—especially where believers are tired, discouraged, or persecuted. Sustain them by your Spirit, and make us bold to hold out the gospel of our Saviour while the door of mercy remains open.
+Lord, in your mercy,
+**All: hear our prayer.**
+
+We pray for our world and our leaders—for places torn by war, greed, and disaster. Give wisdom to those who govern, and strengthen those who care for the vulnerable and protect the weak.
+Lord, in your mercy,
+**All: hear our prayer.**
+
+We pray for everyone carrying the heaviness of toil, illness, ageing, grief, or loneliness this Christmas. When our strength fails and our bodies remind us we are dust, anchor us in the promise that Christ will return to wipe away every tear and raise us to glory.
+Lord, in your mercy,
+**All: hear our prayer.**
+
+We pray for our families, friends, and neighbours in Hurstville and beyond who do not yet know Jesus. Move them beyond the sentiment of Christmas to see him as their Saviour and coming King.
+Lord, in your mercy,
+**All: hear our prayer.**
+
+Leader: Keep us watchful, hopeful, and joyful until faith becomes sight. We pray in the name of Jesus, using the words he taught us:
+
+**All: [The Lord’s Prayer]
+Our Father in heaven,
+hallowed be your name,
+your kingdom come,
+your will be done,
+on earth as in heaven.
+Give us today our daily bread.
+Forgive us our sins
+as we forgive those who sin against us.
+Lead us not into temptation
+but deliver us from evil.
+For the kingdom, the power, and the glory are yours
+now and for ever.
+Amen.**
+
+<!--
+COMMENTED OUT FOR CHRISTMAS SERVICES
+
 ## Week A
 
 | **Section** | **Content** |
@@ -19,6 +66,6 @@ We beseech you, Lord pour your grace into our hearts; that, as we have known the
 | **Church Ministries** |**EAL/D** <br><br> Heavenly Father,<br><br> We thank you for our Everyday English Ministry and for every teacher who pours time, care, and effort into serving our students. Thank you for their well-earned rest over the break—refresh their minds, bodies, and spirits. As classes return in early February, prepare our teachers and students alike, and bless the relationships and gospel opportunities ahead. <br><br>**Amen.**<br><br><br><br>**Redevelopment** <br><br>As another year passes, and as we wait upon the Lord, please pray for patience and faith. We’re planning to change things around a bit with the morning ministries in 2027.  We’ll be trialing it in the summer period. Please pray for those who will be impacted. Please pray that it’ll help to move us away from prioritising comfort and convenience to missions and service. Pray that all that we plan to yield much  Gospel fruitfulness.|
 | **Groups in Church** | **People with disabilities** <br><br> _(Please reflect on your own prayer)_|
 | **Special Items & Events** | **Year 12 ATAR results** <br><br> Sovereign and loving Father, we thank You for bringing our Year 12 students through their schooling and exams, and we pray for them and their parents as results and ATARs are released. Where there is relief and joy, we give You thanks; where there is disappointment, stress, or fear of the unknown, bring Your deep peace. Turn our eyes to Jesus, the author and perfecter of our faith, and remind each graduate that their true identity is safely hidden and anchored in Christ alone. Help them—and all of us—to trust not in our own plans, but in You, the faithful God who holds the future, that we might continue to follow and glorify You in all things. Through Jesus Christ our Lord, Amen |
----
+-->
 - **Additional prayer points can be found [here](https://stgeorgeshurstville.org.au/prayer)**
 
