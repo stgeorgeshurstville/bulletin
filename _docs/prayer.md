@@ -6,6 +6,8 @@ order: 4
 ## Collect
 We beseech you, Lord pour your grace into our hearts; that, as we have known the incarnation of your Son Jesus Christ by the message of an angel, so by his cross and passion we may be brought to the glory of his resurrection, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. **Amen.**
 
+
+---
 ## Week A
 
 | **Section** | **Content** |
@@ -17,5 +19,6 @@ We beseech you, Lord pour your grace into our hearts; that, as we have known the
 | **Church Ministries** |**EAL/D** <br><br> Heavenly Father,<br><br> We thank you for our Everyday English Ministry and for every teacher who pours time, care, and effort into serving our students. Thank you for their well-earned rest over the break—refresh their minds, bodies, and spirits. As classes return in early February, prepare our teachers and students alike, and bless the relationships and gospel opportunities ahead. <br><br>**Amen.**<br><br><br><br>**Redevelopment** <br><br>As another year passes, and as we wait upon the Lord, please pray for patience and faith. We’re planning to change things around a bit with the morning ministries in 2027.  We’ll be trialing it in the summer period. Please pray for those who will be impacted. Please pray that it’ll help to move us away from prioritising comfort and convenience to missions and service. Pray that all that we plan to yield much  Gospel fruitfulness.|
 | **Groups in Church** | **People with disabilities** <br><br> _(Please reflect on your own prayer)_|
 | **Special Items & Events** | **Year 12 ATAR results** <br><br> Sovereign and loving Father, we thank You for bringing our Year 12 students through their schooling and exams, and we pray for them and their parents as results and ATARs are released. Where there is relief and joy, we give You thanks; where there is disappointment, stress, or fear of the unknown, bring Your deep peace. Turn our eyes to Jesus, the author and perfecter of our faith, and remind each graduate that their true identity is safely hidden and anchored in Christ alone. Help them—and all of us—to trust not in our own plans, but in You, the faithful God who holds the future, that we might continue to follow and glorify You in all things. Through Jesus Christ our Lord, Amen |
-
+---
 - **Additional prayer points can be found [here](https://stgeorgeshurstville.org.au/prayer)**
+
