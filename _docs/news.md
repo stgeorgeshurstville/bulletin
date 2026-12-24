@@ -11,13 +11,13 @@ order: 5
 | Every Friday | The Bridge | 6:00PM - 7:30PM |
 
 ## General
-### 🎶 Service of Carols & Lessons
+### Anglican Aid Christmas Appeal 
 
-Come and experience the story of Jesus' birth through the scriptures and traditional carols. Join us for a special morning of music, readings, and reflection as we prepare our hearts for Christmas. Family and friends are warmly invited to attend!
+This Christmas Day, we rejoice that the Lord has come into our world as Saviour. In a world wearied by poverty, conflict, and hardship, Jesus reminds us that God has not forgotten us. We can put that grace into action through Anglican Aid’s Christmas Appeal. Your gift supports practical care and gospel ministry—helping out a number of different projects such as repairing conflict-damaged schools in DR Congo, helping people with disabilities in Tanzania, bringing clean water to rural communities in Burundi, and keeping girls in Years 9 and 10 in school in Pakistan.
+If you are able to give, you can do so through the offertory box or online:
+BSB: 032 055
+ACC: 494 673 (Global Missions)
 
-* **When:** Sunday, December 13th at 9:30am
-* **Where:** St George's Hurstville Anglican Church (2 The Avenue, Hurstville)
-* **Parking:** Please park either on the street or in the council car park at 7–11 The Avenue.
 
 ### 👑 Christmas Day Service
 
