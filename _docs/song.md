@@ -4,7 +4,7 @@ order: 1
 ---
 
 ## Song 1: Hark! The Herald angels sing
-<br><br>Hark! the herald angels sing
+Hark! the herald angels sing
 <br>"Glory to the newborn King
 <br>Peace on earth and mercy mild
 <br>God and sinners reconciled!"
@@ -42,7 +42,7 @@ Words: Charles Wesley | Music: Felix Mendelssohn  Public Domain
 
 
 ## Song 2: O Come O Come Emmanuel
-<br><br>O come, O come, Emmanuel
+O come, O come, Emmanuel
 <br>And ransom captive Israel
 <br>That mourns in lonely exile here
 <br>Until the Son of God appear
@@ -78,7 +78,7 @@ CCLI 174113 (streaming licence)
 Original words (v. 1-2) translated by John M. Neale (1851). Music, VENI EMMANUEL. Alt. and add. words (v. 3-5) by Steve Cook and Bob Kauflin. © 2014 Sovereign Grace Praise CCLI 7031873 
 
 ## Song 3: O Holy Night (Hear the Gospel Story)
-<br><br>O holy night, the stars are brightly shining,
+O holy night, the stars are brightly shining,
 <br>It is the night of the dear Savior’s birth.
 <br><br>Long lay the world in sin and error pining,
 <br>Till He appeared and the soul felt its worth.
@@ -111,7 +111,7 @@ CCLI 174113 (streaming licence)
 Original words (v. 1) by Placide Cappeau. Translated by John S. Dwight. Music by Adolphe C. Adams (1847). Add. words (v. 2-3) by Kevin Hartnett. © 2014 Sovereign Grace Worship CCLI #7031877
 
 ## Song 4 (4pm): Jesus Saves
-<br><br>The world belongs to God
+The world belongs to God
 <br>He spoke and there it was
 <br>Though it was very good
 <br>It all went bad because
