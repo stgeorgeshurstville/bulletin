@@ -39,8 +39,7 @@ Dear God, thank you for letting us know you. Please help us learn from your word
 
 ³⁹ When Joseph and Mary had done everything required by the Law of the Lord, they returned to Galilee to their own town of Nazareth. ⁴⁰ And the child grew and became strong; he was filled with wisdom, and the grace of God was on him.
 
-## Sermon Outline
-### 
+## Sermon Outline 
 - Learning from people with no hope and joy 
 - Planning is not hope 
 - Watching from a prison cell 
