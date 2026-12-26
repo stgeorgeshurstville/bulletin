@@ -56,8 +56,6 @@ Farewell.
 
 ³⁰ So the men were sent down to Antioch. There they gathered the church together. They gave the letter to them. ³¹ The people read it. They were glad for its message of hope. ³² Judas and Silas were prophets. They said many things to give strength and hope to the believers. ³³ - ³⁴ Judas and Silas stayed there for some time. Then the believers sent them away with the blessing of peace. They sent them back to those who had sent them out. ³⁵ Paul and Barnabas remained in Antioch. There they and many others taught and preached the word of the Lord.
 
-Paul and Barnaba
-
 ## Sermon Outline 
 na
 
