@@ -20,24 +20,43 @@ order: 2
 ### Prayer
 Dear God, thank you for letting us know you. Please help us learn from your word. Help us to serve and praise you. **Amen!**
 
-### Luke 2:22-40 (NIV)
+### Acts 15:1-35 (NIRV)
 
-²² When the time came for the purification rites required by the Law of Moses, Joseph and Mary took him to Jerusalem to present him to the Lord ²³ (as it is written in the Law of the Lord, “Every firstborn male is to be consecrated to the Lord” ), ²⁴ and to offer a sacrifice in keeping with what is said in the Law of the Lord: “a pair of doves or two young pigeons.” 
+¹ Certain people came down from Judea to Antioch. Here is what they were teaching the believers. “Moses commanded you to be circumcised,” they said. “If you aren’t, you can’t be saved.” ² But Paul and Barnabas didn’t agree with this. They argued strongly with them. So Paul and Barnabas were appointed to go up to Jerusalem. Some other believers were chosen to go with them. They were told to ask the apostles and elders about this question. ³ The church sent them on their way. They traveled through Phoenicia and Samaria. There they told how the Gentiles had turned to God. This news made all the believers very glad. ⁴ When they arrived in Jerusalem, the church welcomed them. The apostles and elders welcomed them too. Then Paul and Barnabas reported everything God had done through them.
 
-²⁵ Now there was a man in Jerusalem called Simeon, who was righteous and devout. He was waiting for the consolation of Israel, and the Holy Spirit was on him. ²⁶ It had been revealed to him by the Holy Spirit that he would not die before he had seen the Lord’s Messiah. ²⁷ Moved by the Spirit, he went into the temple courts. When the parents brought in the child Jesus to do for him what the custom of the Law required, ²⁸ Simeon took him in his arms and praised God, saying:
+⁵ Some of the believers were Pharisees. They stood up and said, “The Gentiles must be circumcised. They must obey the law of Moses.”
 
-²⁹ “Sovereign Lord, as you have promised,
-<br>you may now dismiss your servant in peace.
-<br>³⁰ For my eyes have seen your salvation,
-<br>³¹ which you have prepared in the sight of all nations:
-<br>³² a light for revelation to the Gentiles,
-<br>and the glory of your people Israel.”
+⁶ The apostles and elders met to consider this question. ⁷ After they had talked it over, Peter got up and spoke to them. “Brothers,” he said, “you know that some time ago God chose me. He appointed me to take the good news to the Gentiles. He wanted them to hear the good news and believe. ⁸ God knows the human heart. By giving the Holy Spirit to the Gentiles, he showed that he accepted them. He did the same for them as he had done for us. ⁹ God showed that there is no difference between us and them. That’s because he made their hearts pure because of their faith. ¹⁰ Now then, why are you trying to test God? You test him when you put a heavy load on the shoulders of Gentiles. Our people of long ago couldn’t carry that load. We can’t either. ¹¹ No! We believe we are saved through the grace of our Lord Jesus. The Gentiles are saved in the same way.”
 
-³³ The child’s father and mother marveled at what was said about him. ³⁴ Then Simeon blessed them and said to Mary, his mother: “This child is destined to cause the falling and rising of many in Israel, and to be a sign that will be spoken against, ³⁵ so that the thoughts of many hearts will be revealed. And a sword will pierce your own soul too.”
+¹² Everyone became quiet as they listened to Barnabas and Paul. They were telling about the signs and wonders God had done through them among the Gentiles. ¹³ When they finished, James spoke up. “Brothers,” he said, “listen to me. ¹⁴ Simon Peter has explained to us what God has now done. He has chosen some of the Gentiles to be among his very own people. ¹⁵ The prophets’ words agree with that. They say,
 
-³⁶ There was also a prophet, Anna, the daughter of Penuel, of the tribe of Asher. She was very old; she had lived with her husband seven years after her marriage, ³⁷ and then was a widow until she was eighty-four. She never left the temple but worshiped night and day, fasting and praying. ³⁸ Coming up to them at that very moment, she gave thanks to God and spoke about the child to all who were looking forward to the redemption of Jerusalem.
+¹⁶ “ ‘After this I will return
+and set up again David’s fallen tent.
+I will rebuild what was destroyed.
+I will make it what it used to be.
+¹⁷ Then everyone else can look to the Lord.
+This includes all the Gentiles who belong to me, says the Lord.
+The Lord is the one who does these things.’ (Amos ⁹ : ¹¹ , ¹² )
+¹⁸ The Lord does things that have been known from long ago.
 
-³⁹ When Joseph and Mary had done everything required by the Law of the Lord, they returned to Galilee to their own town of Nazareth. ⁴⁰ And the child grew and became strong; he was filled with wisdom, and the grace of God was on him.
+¹⁹ “Now here is my decision. We should not make it hard for the Gentiles who are turning to God. ²⁰ Here is what we should write to them. They must not eat food that has been made impure by being offered to statues of gods. They must not commit sexual sins. They must not eat the meat of animals that have been choked to death. And they must not drink blood. ²¹ These laws of Moses have been preached in every city from the earliest times. They are read out loud in the synagogues every Sabbath day.”
+
+A Letter Is Written to Gentile Believers
+²² Then the apostles, the elders and the whole church decided what to do. They would choose some of their own men who were leaders among the believers. They would send them to Antioch with Paul and Barnabas. So they chose Judas Barsabbas and Silas. They were leaders among the believers. ²³ Here is the letter they sent with them.
+
+The apostles and elders, your brothers, are writing this letter.
+
+We are sending it to the Gentile believers in Antioch, Syria and Cilicia.
+
+Greetings.
+
+²⁴ We have heard that some of our people came to you and caused trouble. You were upset by what they said. But we had given them no authority to go. ²⁵ So we all agreed to send our dear friends Barnabas and Paul to you. We chose some other men to go with them. ²⁶ Barnabas and Paul have put their lives in danger. They did it for the name of our Lord Jesus Christ. ²⁷ So we are sending Judas and Silas with them. What they say will agree with this letter. ²⁸ Here is what seemed good to the Holy Spirit and to us. We will not give you a load that is too heavy. So here are a few basic rules. ²⁹ Don’t eat food that has been offered to statues of gods. Don’t drink blood. Don’t eat the meat of animals that have been choked to death. And don’t commit sexual sins. You will do well to keep away from these things.
+
+Farewell.
+
+³⁰ So the men were sent down to Antioch. There they gathered the church together. They gave the letter to them. ³¹ The people read it. They were glad for its message of hope. ³² Judas and Silas were prophets. They said many things to give strength and hope to the believers. ³³ - ³⁴ Judas and Silas stayed there for some time. Then the believers sent them away with the blessing of peace. They sent them back to those who had sent them out. ³⁵ Paul and Barnabas remained in Antioch. There they and many others taught and preached the word of the Lord.
+
+Paul and Barnaba
 
 ## Sermon Outline 
 - Learning from people with no hope and joy 
