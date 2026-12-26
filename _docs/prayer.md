@@ -6,6 +6,14 @@ order: 4
 ## Collect
 Lord our God, you have given us as our example the life of Jesus in his home: grant that all Christian families may be so bound together in love and service that we may rejoice together in your heavenly home; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, now and for ever. **Amen.**
 
+|From the Passage| Heavenly Father, <br> As we gather in this season of celebration, travel, and shared tables, we bring you both our gratitude and our ache. Thank you for the gift of relationships and the longing you have placed in us to belong. Yet you also see the quiet grief of this season: fractured homes, estrangement, old wounds, and the pain of feeling left on the outside. Meet us in that tension with your grace.<br> ​Thank you for the good news of Jesus—that you did not come only to rescue isolated individuals, but to gather a people from every nation into your household. You are the God who brings near those who were once far off, and because you can unite people across deep divides, we refuse to give up on what you can do in our families and in our communities.
+<br> Guard us from adding anything to the finished work of your Son. Give us love anchored in truth, so we never dilute the gospel, and remind us again that we are purified and saved by your Spirit and by grace through faith.
+<br> Shape our life together as a church. Forgive us when we grow comfortable, insulated, or self-protective. Knit us into one heart and one mind across cultures, backgrounds, and generations, and give us the humility and forbearance to lean outward in sacrificial love and service.
+<br> As we gather around our tables and look ahead to the coming year, hold us fast to the grace that saves us, and guard the love that keeps us together—until the day we worship before your throne as one people.
+<br> ​Amen.|
+
+
+
 ## Prayer
 Leader: Let us declare our faith in the Saviour who has come and is coming again. Do you believe in God the Father?
 
