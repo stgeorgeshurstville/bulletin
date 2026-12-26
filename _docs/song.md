@@ -20,76 +20,76 @@ order: 1
 
 ## 9:30am Song Lyrics <br>
 
-### Song 1 (9:30am): Holy Forever (Christmas Version) 
-[Verse 1]
- Held within a manger, the Son of God arrived
- The One who would be called Emmanuel
- The promise was delivered unto a virgin bride
- The One who would be called Emmanuel
+### Song 1 (9:30am): Holy Forever (Christmas Version) <br>
+[Verse 1]<br>
+ Held within a manger, the Son of God arrived<br>
+ The One who would be called Emmanuel<br>
+ The promise was delivered unto a virgin bride<br>
+ The One who would be called Emmanuel<br><br>
 
- [Pre-Chorus]
- Your name is the highest
- Your name is the greatest
- Your name stands above them all
- All thrones and dominions
- All powers and positions
- Your name stands above them all
+ [Pre-Chorus]<br>
+ Your name is the highest<br>
+ Your name is the greatest<br>
+ Your name stands above them all<br>
+ All thrones and dominions<br>
+ All powers and positions<br>
+ Your name stands above them all<br><br>
 
- [Chorus]
- And the angels cry, "Holy"
- All creation cries, "Holy"
- You are lifted high, holy
- Holy forever
+ [Chorus]<br>
+ And the angels cry, "Holy"<br>
+ All creation cries, "Holy"<br>
+ You are lifted high, holy<br>
+ Holy forever<br><br>
 
- [Verse 2]
- In the humble town of David, a Savior born today
- The One who would be called Emmanuel
- Behold the host of heaven with holy roar proclaim
- The One who would be called Emmanuel
- The Messiah, our God is with us now
+ [Verse 2]<br>
+ In the humble town of David, a Savior born today<br>
+ The One who would be called Emmanuel<br>
+ Behold the host of heaven with holy roar proclaim<br>
+ The One who would be called Emmanuel<br>
+ The Messiah, our God is with us now<br><br>
  
-[Chorus]
- And the angels cry, "Holy"
- All creation cries, "Holy"
- You are lifted high, holy
- Holy forever
- Hear Your people sing, "Holy"
- To the King of kings, holy
- You will always be holy
- Holy forever
+[Chorus]<br>
+ And the angels cry, "Holy"<br>
+ All creation cries, "Holy"<br>
+ You are lifted high, holy<br>
+ Holy forever<br>
+ Hear Your people sing, "Holy"<br>
+ To the King of kings, holy<br>
+ You will always be holy<br>
+ Holy forever<br><br>
 
- [Pre-Chorus]
- Your name is the highest
- Your name is the greatest
- Your name stands above them all
-All thrones and dominions
- All powers and positions
- Your name stands above them all, Jesus
+ [Pre-Chorus]<br>
+ Your name is the highest<br>
+ Your name is the greatest<br>
+ Your name stands above them all<br>
+All thrones and dominions<br>
+ All powers and positions<br>
+ Your name stands above them all, Jesus<br><br>
 
 
-Your name is the highest
- Your name is the greatest
- Your name stands above them all
- All thrones and dominions
- All powers and positions
- Your name stands above them all
+Your name is the highest<br>
+ Your name is the greatest<br>
+ Your name stands above them all<br>
+ All thrones and dominions<br>
+ All powers and positions<br>
+ Your name stands above them all<br><br>
 
- [Chorus]
- And the angels cry, "Holy"
- All creation cries, "Holy"
- You are lifted high, holy
- Holy forever
- Hear Your people sing, "Holy"
- To the King of kings, holy
- You will always be holy
- Holy forever
+ [Chorus]<br>
+ And the angels cry, "Holy"<br>
+ All creation cries, "Holy"<br>
+ You are lifted high, holy<br>
+ Holy forever<br>
+ Hear Your people sing, "Holy"<br>
+ To the King of kings, holy<br>
+ You will always be holy<br>
+ Holy forever<br><br>
  
-You will always be holy
- Holy forever
+You will always be holy<br>
+ Holy forever<br><br>
  
-@2024 CLI Song # 7201044 Brian Johnson | Chris Tomlin | Jason Ingram | Jenn Johnson | Phil Wickham © Brian and Jenn Publishing (Admin. by Bethel Music Publishing) Capitol CMG Paragon
-CCLI 62951 (main copyright licence)
-CCLI 174113 (streaming licence)
+@2024 CLI Song # 7201044 Brian Johnson | Chris Tomlin | Jason Ingram | Jenn Johnson | Phil Wickham © Brian and Jenn<br> Publishing (Admin. by Bethel Music Publishing) Capitol CMG Paragon<br>
+CCLI 62951 (main copyright licence)<br>
+CCLI 174113 (streaming licence)<br><br>
 
 
 ### Song 2: Look To The Skies<br>
