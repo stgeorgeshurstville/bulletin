@@ -59,10 +59,7 @@ Farewell.
 Paul and Barnaba
 
 ## Sermon Outline 
-- Learning from people with no hope and joy 
-- Planning is not hope 
-- Watching from a prison cell 
-- Joy is defiance 
+na
 
 
 
