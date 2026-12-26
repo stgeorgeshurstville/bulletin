@@ -18,6 +18,5 @@ Lord our God, you have given us as our example the life of Jesus in his home: gr
 |Special Items & Events|_(Please reflect on your own prayer)_|
 
 
--->
 - **Additional prayer points can be found [here](https://stgeorgeshurstville.org.au/prayer)**
 
