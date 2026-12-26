@@ -94,169 +94,167 @@ CCLI 174113 (streaming licence)<br><br>
 
 ### Song 2: Look To The Skies<br>
 
-<p style="font-weight:bold;margin:0 0 .25rem;">Verse 1</p>
-<p style="margin:0;line-height:1.5;">Maker of the heavens and earth<br>
-Exalted by the roar of a multitude<br>
-“Salvation and glory and power<br>
-belong to our God”.</p>
-</div>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Verse 2</p>
-<p style="margin:0;line-height:1.5;">The cry of hallelujah resounds<br>
-The fullness of time shows his victory<br>
-Justice and truth are revealed<br>
-his wisdom adored</p>
-</div>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
-<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
-Hallelujah the Almighty reigns!<br>
-Let us all rejoice and give him all our praise, our praise.</p>
-</div>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
-Hallelujah to the God of power!<br>
-The people of the Lord are ready to see their king,<br>
-Jesus! Jesus!</p>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Verse 3</p>
-<p style="margin:0;line-height:1.5;">Praise the Lord you servants of God<br>
-All who fear him come, whether small or great.<br>
-Fall before his throne in awe<br>
-And worship him</p>
-</div>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Verse 4</p>
-<p style="margin:0;line-height:1.5;">Blessed are those who will feast<br>
-The glorious banquet of God himself<br>
-The wedding of the Lamb has come,<br>
-His bride is now here.</p>
-</div>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
-<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
-Hallelujah the Almighty reigns!<br>
-Let us all rejoice and give him all our praise, our praise.</p>
-</div>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
-Hallelujah to the God of power!<br>
-The people of the Lord are ready to see their king,<br>
-Jesus! Jesus!<br>
-Jesus! Jesus!</p>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI Song # 4512716 © 2003 Mark Peterson</p>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
-CCLI 174113 (streaming licence)</p>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
-CCLI 174113 (streaming licence)</p>
+Song 2 (9:30am): Amazing Grace<br>
+Amazing grace! how sweet the sound,<br>
+That saved a wretch; like me!<br>
+I once was lost, but now am found,<br>
+Was blind, but now I see.<br><br>
+ 
+T’was grace that taught my heart to fear,<br>
+And grace my fears relieved;<br>
+How precious did that grace appear<br>
+The hour I first believed!<br><br>
+ 
+My chains are gone, I've been set free<br>
+My God, my Savior has ransomed me<br>
+And like a flood, His mercy reigns<br>
+Unending love, amazing grace <br><br>
 
-### Song 3: There is a Hope<br>
+He Lord has promised good to me<br>
+His word my hope secures<br>
+He will my shield and portion be<br>
+As long as life endures<br><br>
+ 
+My chains are gone, I've been set free<br>
+My God, my Savior, has ransomed me<br>
+And like a fog, His mercy reigns<br>
+Unending love, amazing grace<br><br>
+ 
+My chains are gone, I've been set free<br>
+My God, my Savior, has ransomed me<br>
+And like a fog, His mercy reigns<br>
+Unending love, amazing grace<br><br>
+ 
+The earth shall soon dissolve like snow<br>
+The sun forbear to shine<br>
+But God who called me here below<br>
+Will be forever mine<br>
+Will be forever mine<br>
+You are forever mine<br><br>
+ 
+© 1779 John Newton | Hymnals | Public domain. <br>
+CCLI 62951 (main copyright licence)<br>
+CCLI 174113 (streaming licence)<br><br>
 
-<p style="font-weight:bold;margin:0 0 .25rem;">Verse 1</p>
-<p style="margin:0;line-height:1.5;">Maker of the heavens and earth<br>
-Exalted by the roar of a multitude<br>
-“Salvation and glory and power<br>
-belong to our God”.</p>
-</div>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Verse 2</p>
-<p style="margin:0;line-height:1.5;">The cry of hallelujah resounds<br>
-The fullness of time shows his victory<br>
-Justice and truth are revealed<br>
-his wisdom adored</p>
-</div>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
-<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
-Hallelujah the Almighty reigns!<br>
-Let us all rejoice and give him all our praise, our praise.</p>
-</div>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
-Hallelujah to the God of power!<br>
-The people of the Lord are ready to see their king,<br>
-Jesus! Jesus!</p>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Verse 3</p>
-<p style="margin:0;line-height:1.5;">Praise the Lord you servants of God<br>
-All who fear him come, whether small or great.<br>
-Fall before his throne in awe<br>
-And worship him</p>
-</div>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Verse 4</p>
-<p style="margin:0;line-height:1.5;">Blessed are those who will feast<br>
-The glorious banquet of God himself<br>
-The wedding of the Lamb has come,<br>
-His bride is now here.</p>
-</div>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
-<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
-Hallelujah the Almighty reigns!<br>
-Let us all rejoice and give him all our praise, our praise.</p>
-</div>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
-Hallelujah to the God of power!<br>
-The people of the Lord are ready to see their king,<br>
-Jesus! Jesus!<br>
-Jesus! Jesus!</p>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI Song # 4512716 © 2003 Mark Peterson</p>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
-CCLI 174113 (streaming licence)</p>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
-CCLI 174113 (streaming licence)</p>
 
-### Song 4: Joy To The World<br>
+### Song 3  (9:30am): Worthy is the Lamb<br>
 
-<p style="font-weight:bold;margin:0 0 .25rem;">Verse 1</p>
-<p style="margin:0;line-height:1.5;">Maker of the heavens and earth<br>
-Exalted by the roar of a multitude<br>
-“Salvation and glory and power<br>
-belong to our God”.</p>
-</div>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Verse 2</p>
-<p style="margin:0;line-height:1.5;">The cry of hallelujah resounds<br>
-The fullness of time shows his victory<br>
-Justice and truth are revealed<br>
-his wisdom adored</p>
-</div>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
-<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
-Hallelujah the Almighty reigns!<br>
-Let us all rejoice and give him all our praise, our praise.</p>
-</div>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
-Hallelujah to the God of power!<br>
-The people of the Lord are ready to see their king,<br>
-Jesus! Jesus!</p>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Verse 3</p>
-<p style="margin:0;line-height:1.5;">Praise the Lord you servants of God<br>
-All who fear him come, whether small or great.<br>
-Fall before his throne in awe<br>
-And worship him</p>
-</div>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Verse 4</p>
-<p style="margin:0;line-height:1.5;">Blessed are those who will feast<br>
-The glorious banquet of God himself<br>
-The wedding of the Lamb has come,<br>
-His bride is now here.</p>
-</div>
-<div style="margin-bottom:1.5rem;">
-<p style="font-weight:bold;margin:0 0 .25rem;">Chorus</p>
-<p style="margin:0;line-height:1.5;font-style:italic;">Hallelujah to the King of Kings!<br>
-Hallelujah the Almighty reigns!<br>
-Let us all rejoice and give him all our praise, our praise.</p>
-</div>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">Hallelujah to the Lord of Lords!<br>
-Hallelujah to the God of power!<br>
-The people of the Lord are ready to see their king,<br>
-Jesus! Jesus!<br>
-Jesus! Jesus!</p>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI Song # 4512716 © 2003 Mark Peterson</p>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
-CCLI 174113 (streaming licence)</p>
-<p style="margin-top:2.5rem;font-size:.85rem;color:#555;line-height:1.5;">CCLI 62951 (main copyright licence)<br>
-CCLI 174113 (streaming licence)</p>
--->
+Thank you for the cross, Lord<br>
+Thank you for the price You paid<br>
+Bearing all my sin and shame<br>
+In love You came<br>
+And gave amazing grace<br><br>
+ 
+Thank you for this love, Lord<br>
+Thank you for the nail pierced hands<br>
+Washed me in Your cleansing flow<br>
+Now all I know<br>
+Your forgiveness and embrace<br><br>
+ 
+Worthy is the Lamb<br>
+ Seated on the throne<br>
+ Crown You now with many crowns<br>
+ You reign victorious<br><br>
+ 
+High and lifted up<br>
+ Jesus Son of God<br>
+ The Darling of Heaven crucified<br>
+ Worthy is the Lamb<br>
+ Worthy is the Lamb<br><br>
+ 
+Thank you for the cross, Lord<br>
+ Thank you for the price You paid<br>
+ Bearing all my sin and shame<br>
+ In love You came<br>
+ And gave amazing grace<br><br>
+ 
+Thank you for this love, Lord<br>
+ Thank you for the nail pierced hands<br>
+ Washed me in Your cleansing flow<br>
+ Now all I know<br>
+ Your forgiveness and embrace<br><br>
+ 
+Worthy is the Lamb<br>
+Seated on the throne<br>
+Crown You now with many crowns<br>
+You reign victorious<br><br>
+ 
+High and lifted up<br>
+Jesus Son of God<br>
+The Darling of Heaven crucified<br>
+Worthy is the Lamb<br>
+Worthy is the Lamb<br>
+Worthy is the Lamb<br>
+Worthy is the Lamb<br><br>
+ 
+Worthy is the Lamb<br>
+Seated on the throne<br>
+Crown You now with many crowns<br>
+You reign victorious<br><br>
+ 
+High and lifted up<br>
+Jesus Son of God<br>
+The Darling of Heaven crucified<br>
+Worthy is the Lamb<br>
+Worthy is the Lamb<br>
+Worthy is the Lamb<br><br>
+
+© 2001, Hillsong worship, Integrity Music Inc.<br>
+CCLI 62951 (main copyright licence)<br>
+CCLI 174113 (streaming licence)<br><br>
+
+
+### Song 4 (9:30am): Yet Not I But Through Christ in Me
+<br>
+What gift of grace is Jesus my redeemer<br>
+There is no more for heaven now to give<br>
+He is my joy, my righteousness, and freedom<br>
+My steadfast love, my deep and boundless peace<br><br>
+ 
+To this I hold, my hope is only Jesus<br>
+For my life is wholly bound to his<br>
+Oh how strange and divine, I can sing: all is mine!<br>
+Yet not I, but through Christ in me<br><br>
+ 
+The night is dark but I am not forsaken<br>
+For by my side, the Saviour He will stay<br>
+I labour on in weakness and rejoicing<br>
+For in my need, His power is displayed<br><br>
+ 
+To this I hold, my Shepherd will defend me<br>
+Through the deepest valley He will lead<br>
+Oh the night has been won, and I shall overcome!<br>
+Yet not I, but through Christ in me<br><br>
+ 
+No fate I dread, I know I am forgiven<br>
+The future sure, the price it has been paid<br>
+For Jesus bled and suffered for my pardon<br>
+And He was raised to overthrow the grave<br><br>
+ 
+To this I hold, my sin has been defeated<br>
+Jesus now and ever is my plea<br>
+Oh the chains are released, I can sing: I am free!<br>
+Yet not I, but through Christ in me<br><br>
+ 
+With every breath I long to follow Jesus<br>
+For He has said that He will bring me home<br>
+And day by day I know He will renew me<br>
+Until I stand with joy before the throne<br><br>
+ 
+To this I hold, my hope is only Jesus<br>
+All the glory evermore to Him<br>
+When the race is complete, still my lips shall repeat:<br>
+Yet not I, but through Christ in me!<br><br>
+ 
+To this I hold, my hope is only Jesus<br>
+All the glory evermore to Him<br>
+When the race is complete, still my lips shall repeat:<br>
+Yet not I, but through Christ in me!<br>
+When the race is complete, still my lips shall repeat:<br>
+Yet not I, but through Christ in me!<br>
+Yet not I, but through Christ in me!<br>
+Yet not I, but through Christ in me!<br><br>
+ 
+© 2018 CCLI #7121852, CityAlight Music<br>
+CCLI 62951 (main copyright licence)<br>
+CCLI 174113 (streaming licence)<br><br>
