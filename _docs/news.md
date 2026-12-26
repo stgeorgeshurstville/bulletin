@@ -7,8 +7,7 @@ order: 5
 
 | Date | Event | Time |
 | ---- | ---- | ---- |
-| Friday 25 December | Christmas Day Service | 9:30am |
-| Every Friday | The Bridge | 6:00PM - 7:30PM |
+na
 
 ## General
 ### Anglican Aid Christmas Appeal 
