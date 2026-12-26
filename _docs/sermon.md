@@ -30,14 +30,14 @@ Dear God, thank you for letting us know you. Please help us learn from your word
 
 ¹² Everyone became quiet as they listened to Barnabas and Paul. They were telling about the signs and wonders God had done through them among the Gentiles. ¹³ When they finished, James spoke up. “Brothers,” he said, “listen to me. ¹⁴ Simon Peter has explained to us what God has now done. He has chosen some of the Gentiles to be among his very own people. ¹⁵ The prophets’ words agree with that. They say,
 
-¹⁶ “ ‘After this I will return
-and set up again David’s fallen tent.
-I will rebuild what was destroyed.
-I will make it what it used to be.
-¹⁷ Then everyone else can look to the Lord.
-This includes all the Gentiles who belong to me, says the Lord.
-The Lord is the one who does these things.’ (Amos ⁹ : ¹¹ , ¹² )
-¹⁸ The Lord does things that have been known from long ago.
+¹⁶ “ ‘After this I will return <br>
+and set up again David’s fallen tent.<br>
+I will rebuild what was destroyed.<br>
+I will make it what it used to be.<br>
+¹⁷ Then everyone else can look to the Lord.<br>
+This includes all the Gentiles who belong to me, says the Lord.<br>
+The Lord is the one who does these things.’ (Amos 9:11, 12)<br>
+¹⁸ The Lord does things that have been known from long ago.<br>
 
 ¹⁹ “Now here is my decision. We should not make it hard for the Gentiles who are turning to God. ²⁰ Here is what we should write to them. They must not eat food that has been made impure by being offered to statues of gods. They must not commit sexual sins. They must not eat the meat of animals that have been choked to death. And they must not drink blood. ²¹ These laws of Moses have been preached in every city from the earliest times. They are read out loud in the synagogues every Sabbath day.”
 
